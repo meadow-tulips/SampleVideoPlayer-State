@@ -1,0 +1,1288 @@
+
+{
+    "userId": "9522acd3-bc98-4ce3-99cb-62c31fd70f9f",
+    "authorizationId": "ab44023b-cafb-4521-bd7e-5570b2bcbefe",
+    "videoType": "RECORDED_VIDEO",
+    "unitProgressVideoModel": {
+        "licenseUrl": "https://api.ace.online/cms/drm/WIDEVINE",
+        "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+        "unitName": "Linear Algebra",
+        "topicId": "679296ef-a6f9-4e43-bd4d-7c655e7d3dbe",
+        "topicName": "Introduction to Engineering Mathematics",
+        "studentId": "9522acd3-bc98-4ce3-99cb-62c31fd70f9f",
+        "subjectId": "7b70f101-85fb-4739-b86b-6d8907ff083f",
+        "subjectName": "Engineering Mathematics - CS - Hindi - New",
+        "catalogueId": "64411c39-9b7d-48af-8c3a-37642b627669",
+        "catalogueName": "GATE - Computer Science and IT - Hinglish",
+        "studentCatalogueId": "5b5a17cc-33f1-4801-9d7a-be10c4af140e",
+        "studentSubjectProgressId": "b6fdf24a-2bca-47db-b6d7-5c90e767a639",
+        "StudentDeviceDetail": {
+            "studentName": "Sushant Shanbhag",
+            "mobile": "9819763821",
+            "email": "sshanbhag01@gmail.com",
+            "deviceOs": "WINDOWS_X64",
+            "deviceModel": "XPS 13 9305",
+            "brand": "Dell Inc.",
+            "osVersion": "1.0.385.0",
+            "manufacture": "Dell Inc."
+        },
+        "subTopicApiModel": [
+            {
+                "contentType": "SUBTOPIC",
+                "quiz": null,
+                "subTopic": {
+                    "subTopicId": "703d6db2-2222-4a8f-a704-4f5111493a0a",
+                    "topicId": "679296ef-a6f9-4e43-bd4d-7c655e7d3dbe",
+                    "topicName": "Introduction to Engineering Mathematics",
+                    "subTopicName": "Introduction to Engineering Mathematics",
+                    "description": "",
+                    "pageContentId": null,
+                    "totalVideoDuration": 300,
+                    "transcodingVersion": "T3",
+                    "videoDetails": {
+                        "videoId": "e23f5475-0e64-4473-a0d3-7284e32a8655",
+                        "subjectId": "231d4917-1dcd-4c98-99e2-71d8b782ef4a",
+                        "videoName": "Introduction to Engineering MathermaticsCSE.mp4",
+                        "videoDurationInSecond": 300,
+                        "size": 79611961,
+                        "videoUrl": "out/v1/7dd69320596b479085d2d59f16c41f20/14224726ba27434a946d77ed38c1dbd5/9b207059ba624e09a618ae509d2dc0cb/index.mpd"
+                    }
+                }
+            }
+        ],
+        "unitProgressModel": [
+            {
+                "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+                "subjectId": "7b70f101-85fb-4739-b86b-6d8907ff083f",
+                "videoDurationInSeconds": 51443.0,
+                "completionPercentage": 13.985404526175452,
+                "lastWatchedTopicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                "studentTopicProgress": [
+                    {
+                        "topicId": "679296ef-a6f9-4e43-bd4d-7c655e7d3dbe",
+                        "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+                        "videoDurationInSeconds": 300.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "703d6db2-2222-4a8f-a704-4f5111493a0a",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "703d6db2-2222-4a8f-a704-4f5111493a0a",
+                                    "topicId": "679296ef-a6f9-4e43-bd4d-7c655e7d3dbe",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 300.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                        "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+                        "videoDurationInSeconds": 7250.0,
+                        "completionPercentage": 20.079326113116725,
+                        "lastWatchedSubTopicId": "502052d1-9908-4446-8000-b9bf80f54933",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "502052d1-9908-4446-8000-b9bf80f54933",
+                                    "topicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                                    "watchedVideoDurationInSeconds": 2.0,
+                                    "videoDurationInSeconds": 125.0,
+                                    "completionPercentage": 1.6
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "68f987da-9254-49ec-9baf-2643e9295056",
+                                    "topicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1101.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "a8ff5b9b-0d89-40e8-a028-6674b00c535a",
+                                    "topicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1661.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ac1b5709-f391-4ba9-ae5a-c8c0ba84498e",
+                                    "topicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2701.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "3b8fbdb3-ee1a-44e3-8bdf-5be67e9a11db",
+                                    "topicId": "34ac49da-fed8-4f2f-8515-a7489108cc2b",
+                                    "watchedVideoDurationInSeconds": 1642.0,
+                                    "videoDurationInSeconds": 1662.0,
+                                    "completionPercentage": 98.796630565583627
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                        "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+                        "videoDurationInSeconds": 16401.0,
+                        "completionPercentage": 33.181029851093868,
+                        "lastWatchedSubTopicId": "90948855-bd8d-4a51-82b5-2891a1ea362b",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "90948855-bd8d-4a51-82b5-2891a1ea362b",
+                                    "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                                    "watchedVideoDurationInSeconds": 2609.0,
+                                    "videoDurationInSeconds": 2609.0,
+                                    "completionPercentage": 100.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "a593e99c-c4f7-423b-8aed-8d0559fe25db",
+                                    "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                                    "watchedVideoDurationInSeconds": 704.0,
+                                    "videoDurationInSeconds": 870.0,
+                                    "completionPercentage": 80.919540229885058
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "906195c8-dcb2-41c3-9a4e-307918fa1e46",
+                                    "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                                    "watchedVideoDurationInSeconds": 581.0,
+                                    "videoDurationInSeconds": 3566.0,
+                                    "completionPercentage": 16.292765002804263
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "8b785448-e1ac-4a4e-9327-81a5e78bf607",
+                                    "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2823.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "bb5d3431-849f-49b3-8940-989888e55106",
+                                    "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 3758.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "fcae166e-8f2e-43fd-be7c-847915b7019f",
+                                    "topicId": "47e8bb9b-a589-42c9-9531-7b4af889151a",
+                                    "watchedVideoDurationInSeconds": 52.0,
+                                    "videoDurationInSeconds": 2775.0,
+                                    "completionPercentage": 1.8738738738738738
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "159b56c9-635c-4b19-b055-52529e1a319d",
+                        "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+                        "videoDurationInSeconds": 14227.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "d48a8c2d-e767-4cc4-b275-5d014b1dd86d",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "d48a8c2d-e767-4cc4-b275-5d014b1dd86d",
+                                    "topicId": "159b56c9-635c-4b19-b055-52529e1a319d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 4836.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "aad41dc5-b383-4377-a279-f85880a361d1",
+                                    "topicId": "159b56c9-635c-4b19-b055-52529e1a319d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2005.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "0be4fc5d-3ad0-4b48-bc62-63adb7c5d46a",
+                                    "topicId": "159b56c9-635c-4b19-b055-52529e1a319d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 5038.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "a0e6374d-1cbc-4392-b030-3249b38100b4",
+                                    "topicId": "159b56c9-635c-4b19-b055-52529e1a319d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2348.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                        "unitId": "fe43f0cd-45ca-431d-927a-078ca3f9fda6",
+                        "videoDurationInSeconds": 13265.0,
+                        "completionPercentage": 16.666666666666668,
+                        "lastWatchedSubTopicId": "78a1b630-b29a-4156-b787-c8801366706e",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "78a1b630-b29a-4156-b787-c8801366706e",
+                                    "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 3299.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "08dadf91-0791-45da-88c2-4922a6c99713",
+                                    "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1398.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "a4a0061f-bb42-4897-abb0-9182e06ece38",
+                                    "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                                    "watchedVideoDurationInSeconds": 4019.0,
+                                    "videoDurationInSeconds": 4019.0,
+                                    "completionPercentage": 100.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "5720e150-0f84-45ab-86b4-a795abbeff76",
+                                    "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1921.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ead4a228-1e4c-4b64-a021-849755a7ed7d",
+                                    "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1867.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "e1775e41-20fb-47a1-9c5f-0879b263a52b",
+                                    "topicId": "de76956e-5424-4c60-9608-f6de6fe1c429",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 761.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "unitId": "a37efa75-1b4d-4543-ac1c-2d3e1af3f3f7",
+                "subjectId": "7b70f101-85fb-4739-b86b-6d8907ff083f",
+                "videoDurationInSeconds": 48618.0,
+                "completionPercentage": 0.0,
+                "lastWatchedTopicId": "562b5519-32f0-49fd-bf87-d11ff5d01fd1",
+                "studentTopicProgress": [
+                    {
+                        "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                        "unitId": "a37efa75-1b4d-4543-ac1c-2d3e1af3f3f7",
+                        "videoDurationInSeconds": 12636.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": null,
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "584c0182-0d4b-41f7-bf2e-a70b7b343fc5",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 681.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "daf33ab0-61b5-4dcf-bd7e-d599db40ac5b",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 503.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "b1660833-1449-45b9-a6ef-41b78da4bbe7",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2003.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "2802b7dc-2c8e-42fb-8db9-c764515d0631",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 423.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "55c0300f-a1a0-4e93-b070-3bd70845de15",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1123.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "16e55609-5652-4568-add7-5f1dcd5371b7",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 784.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "1e14ad19-64f5-4416-bfa9-6b302d9af774",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2404.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "007463e1-ead4-4ad9-9856-af350eccecc4",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1285.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "1652141d-006d-427d-8c17-642c8a5b53de",
+                                    "topicId": "aa1acf00-4877-40b0-8d7e-b108f096e602",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 3430.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "562b5519-32f0-49fd-bf87-d11ff5d01fd1",
+                        "unitId": "a37efa75-1b4d-4543-ac1c-2d3e1af3f3f7",
+                        "videoDurationInSeconds": 4322.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "4237d526-3bba-4c29-b834-1b84d20512f4",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "4237d526-3bba-4c29-b834-1b84d20512f4",
+                                    "topicId": "562b5519-32f0-49fd-bf87-d11ff5d01fd1",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 644.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "c5f4e6c6-bdae-4cc9-b177-9275d89fc20c",
+                                    "topicId": "562b5519-32f0-49fd-bf87-d11ff5d01fd1",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 764.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ab8d21b7-227c-4f3e-97d7-6f145a5446ab",
+                                    "topicId": "562b5519-32f0-49fd-bf87-d11ff5d01fd1",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 756.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "d851d38c-df06-4566-b000-e23a2e5c9794",
+                                    "topicId": "562b5519-32f0-49fd-bf87-d11ff5d01fd1",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2158.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                        "unitId": "a37efa75-1b4d-4543-ac1c-2d3e1af3f3f7",
+                        "videoDurationInSeconds": 7038.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": null,
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "c4878cee-e673-4ac9-aa90-a2899cf2b4fb",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 761.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "aa69e64d-6e56-4779-adfd-8aad4e477263",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 729.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "7de81ef7-3777-4b16-99e8-bc6a61bfcff2",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1296.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "846af8d9-7dff-4a9a-a48e-a07fbd76ad8a",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1540.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "2a94bab2-e81f-41b3-870c-874e67ae5be9",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1409.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "c3839d40-b27c-4b8f-80b2-375c00cae576",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 672.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "388fad28-e0bb-481c-845c-a8e8006ba9b7",
+                                    "topicId": "ff6e61ec-8c59-4aaf-b827-05b30bdf2f45",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 631.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "5d5828e2-d113-49d3-a501-f894d4e77e7d",
+                        "unitId": "a37efa75-1b4d-4543-ac1c-2d3e1af3f3f7",
+                        "videoDurationInSeconds": 10735.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": null,
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "d3490261-4bf8-496b-a64f-91532c682bde",
+                                    "topicId": "5d5828e2-d113-49d3-a501-f894d4e77e7d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1101.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "fb99dbe1-f1ff-42da-b2d5-919cf4299f7e",
+                                    "topicId": "5d5828e2-d113-49d3-a501-f894d4e77e7d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2425.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "f09a4882-dbd2-4eb3-b4fa-6d7b2c1ce6fe",
+                                    "topicId": "5d5828e2-d113-49d3-a501-f894d4e77e7d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 4529.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "078fab92-66a9-46b1-97ca-3c0bbbaf5961",
+                                    "topicId": "5d5828e2-d113-49d3-a501-f894d4e77e7d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2680.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                        "unitId": "a37efa75-1b4d-4543-ac1c-2d3e1af3f3f7",
+                        "videoDurationInSeconds": 13887.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": null,
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ece994f8-9b7a-4e54-bf1b-72c2dd52b0b5",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1080.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "d15e8477-1909-4f7c-a137-168d5e7bca4c",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 538.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ce09ecf7-55b2-42c9-9cfd-7db1ce3c3681",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1464.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "105f7427-18b9-43fb-9429-9068571e04bf",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2060.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "7c03bc88-21af-4abe-9f49-d703b2eb928b",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2416.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "b179a2f3-42db-4000-8a16-d292fea29fe8",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1561.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "73ecd02a-7e19-4e41-abe4-71a193267473",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1902.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "e6e8abe4-844d-464f-a8de-64223d45c7df",
+                                    "topicId": "09760049-ecd1-4b4f-8e03-98d793686303",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2866.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "unitId": "d8782382-683e-4b5d-9f64-b9d9d6d9a4da",
+                "subjectId": "7b70f101-85fb-4739-b86b-6d8907ff083f",
+                "videoDurationInSeconds": 56927.0,
+                "completionPercentage": 0.0,
+                "lastWatchedTopicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                "studentTopicProgress": [
+                    {
+                        "topicId": "9acc671d-0fbb-4f4a-adcc-81ef6622b95d",
+                        "unitId": "d8782382-683e-4b5d-9f64-b9d9d6d9a4da",
+                        "videoDurationInSeconds": 274.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "b26f5638-6119-4266-b61f-cf3c8c68ac00",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "b26f5638-6119-4266-b61f-cf3c8c68ac00",
+                                    "topicId": "9acc671d-0fbb-4f4a-adcc-81ef6622b95d",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 274.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "b52099a3-2638-4adb-aa9d-c097a5fa71c0",
+                        "unitId": "d8782382-683e-4b5d-9f64-b9d9d6d9a4da",
+                        "videoDurationInSeconds": 6517.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "6271b253-dfd5-44ec-ac59-804aefac11d6",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "6271b253-dfd5-44ec-ac59-804aefac11d6",
+                                    "topicId": "b52099a3-2638-4adb-aa9d-c097a5fa71c0",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 872.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "a74ed53c-4a25-48ad-8849-87484fce3a37",
+                                    "topicId": "b52099a3-2638-4adb-aa9d-c097a5fa71c0",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1944.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "94cd4657-b997-4238-857e-0cdbc7e613cb",
+                                    "topicId": "b52099a3-2638-4adb-aa9d-c097a5fa71c0",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2088.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "e56e295d-931c-4640-a687-f464ffcff263",
+                                    "topicId": "b52099a3-2638-4adb-aa9d-c097a5fa71c0",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1613.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                        "unitId": "d8782382-683e-4b5d-9f64-b9d9d6d9a4da",
+                        "videoDurationInSeconds": 20670.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "987fb057-18d9-48a1-8e31-95d2469ae1ab",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "987fb057-18d9-48a1-8e31-95d2469ae1ab",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1118.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "97ce1534-d8b9-483c-aa70-63d00d35db86",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 762.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "f81ebf4a-e616-4fc8-ad68-4031c8efb6b0",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 185.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "56f6f9f6-5e05-474b-bc80-41e61072cb18",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1036.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ebf691ee-8be6-4369-b2b8-15324d92e513",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 5009.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "f86fd713-a62e-4258-9b62-30bbd02d4fd7",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2865.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "2d9e1a76-6944-41d6-9237-73793b146129",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2769.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "d513f623-b326-497e-b0b8-41934a21f382",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1821.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "26cf7541-7124-4fbd-bf40-89cf19b6c676",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 3013.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "0f106d3e-02a1-4835-bc0f-f573431c82f9",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1374.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "7329c5a3-0ae8-4159-b851-392339033d2f",
+                                    "topicId": "89ef9723-64f1-4155-a65f-87a95c14654e",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 718.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                        "unitId": "d8782382-683e-4b5d-9f64-b9d9d6d9a4da",
+                        "videoDurationInSeconds": 25592.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "f182767a-c780-48c1-9a38-5c15f3323180",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "f182767a-c780-48c1-9a38-5c15f3323180",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 836.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "aab5139b-32a6-4ee8-b773-716d4f418c8d",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1253.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ed63cb49-35df-4f04-b453-ea3065cf76e2",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1698.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "f20c7bd6-4eb3-4a4c-af46-dbc7842c56f4",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 972.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "54701626-b732-4a8a-8728-5e393b0cdfc1",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1543.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "54a5ef3e-51b6-4aa2-b9fc-e9c6d70208b4",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2303.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "61b77ec5-221c-4892-9a4c-c35a23590ed5",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 949.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "91aa6d35-b0c2-4eda-909e-e6bce5b7d5ab",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2974.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "6504d4ef-664a-4ce1-9e95-05c0eac14d77",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1122.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "fdcc6fc3-19c8-40ae-bcaf-aaaf233b951d",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1399.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "6c4ec985-4efd-44fd-8dfe-8c42cd8641db",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1689.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "f7d96eec-5258-4317-ae9f-284a8b31f7f0",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2016.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "758391c1-00ca-4dc3-bc8c-52e1622f82b0",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 532.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "50a9d45f-8bc5-49e5-b9df-f5166cf9a64b",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 675.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "5b29a851-ec23-4cb5-835d-ce07646a0aca",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1305.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "b4fcaf79-179b-46f6-9a80-4daa2449b5b4",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 2065.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "03c38468-972f-44fd-9e44-cef64071cae3",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 934.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "ff87bf5c-fb3b-42dc-aef8-7bb054519917",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 909.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "fb86d800-4ab5-4914-aebb-514b9d3e1f4d",
+                                    "topicId": "73afbfd9-da12-4f21-a79b-2c504249a8e5",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 418.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "topicId": "21af7997-a714-4771-bac5-eb34d746d1ae",
+                        "unitId": "d8782382-683e-4b5d-9f64-b9d9d6d9a4da",
+                        "videoDurationInSeconds": 3874.0,
+                        "completionPercentage": 0.0,
+                        "lastWatchedSubTopicId": "6934f743-fc7a-491a-977b-19374629b410",
+                        "lastCompletedQuizId": null,
+                        "studentContentProgress": [
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "6934f743-fc7a-491a-977b-19374629b410",
+                                    "topicId": "21af7997-a714-4771-bac5-eb34d746d1ae",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 267.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "b50db26a-84b7-4250-9cb7-82bd7e5cb892",
+                                    "topicId": "21af7997-a714-4771-bac5-eb34d746d1ae",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1886.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "fb42c27e-33ce-4500-93ce-eb86be810110",
+                                    "topicId": "21af7997-a714-4771-bac5-eb34d746d1ae",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 1148.0,
+                                    "completionPercentage": 0.0
+                                }
+                            },
+                            {
+                                "quiz": null,
+                                "contentType": "SUBTOPIC",
+                                "studentSubtopicProgress": {
+                                    "subTopicId": "0be9dacf-162b-47eb-a5e0-1d328f88a1e4",
+                                    "topicId": "21af7997-a714-4771-bac5-eb34d746d1ae",
+                                    "watchedVideoDurationInSeconds": 0.0,
+                                    "videoDurationInSeconds": 573.0,
+                                    "completionPercentage": 0.0
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "ctAuth": "UYlK2Yy4y3BNikZLTLf9tuUcj1l3A/ssY/JnXXYoIBzzDyVbyJopYApDvVZNzqZ9vGdShz67eE33SS7GwcwfEoKSVLNNvXZZYl0SdE6Ayy67lk372/VB/4kP4UOBa06eyFJ9kdzehfjGAo27W/wWS1+ccfTjqAQBJzedB5qU8CQ=;6fcd6641-584f-4a25-a83f-6ec4de47e562;1726064196457;NWFhMmUxYjlmZjY4ZGY1MWJkMTVlNzA1ZWY4ZjMyYTNlNmQxYjE5ZDI0YTE5ZTFjZWExNjI0Y2JmOWVjMzk4Yw==",
+    "videoSettings": {
+        "speed": {
+            "currentSpeed": "x1",
+            "totalSpeed": [
+                "x0_5",
+                "x0_75",
+                "x1",
+                "x1_25",
+                "x1_5",
+                "x1_75",
+                "x2",
+                "x2_5"
+            ]
+        },
+        "resolution": {
+            "currentResolution": "Auto",
+            "totalResolution": [
+                "Auto",
+                "High",
+                "Good",
+                "Saver"
+            ]
+        },
+        "autoPlay": {
+            "currentAutoPlay": "AutoPlay_No",
+            "totalAutoPlay": [
+                "AutoPlay_No",
+                "AutoPlay_Yes"
+            ]
+        }
+    }
+}
